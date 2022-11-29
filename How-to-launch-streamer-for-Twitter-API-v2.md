@@ -7,3 +7,5 @@ In case Twitter v1 gets deprecated, here is how to launch streamer for Twitter A
     - You can check the logs of the ECS task to make sure that the correct version is running: the first log should contain the version.
 
 To make sure that the streams are running, either check CrowdbreaksStreaming dashboard on AWS CloudWatch, or check that S3 is up to date for active streams.
+
+Also make sure that the right app is connected to the Crowdbreaks project on the [Twitter Developer Portal](https://developer.twitter.com/). The bearer token [will not work](https://github.com/twitterdev/Twitter-API-v2-sample-code/issues/58#issuecomment-939586350) if the app is not linked to the project.
