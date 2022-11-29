@@ -1,0 +1,1 @@
+In case Twitter v1 gets deprecated, here is how to launch streamer for Twitter API v2 (just for storage, [not for anything else yet](https://github.com/digitalepidemiologylab/crowdbreaks-discussions/discussions/13#discussion-4607203)).
