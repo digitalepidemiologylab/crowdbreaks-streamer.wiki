@@ -30,6 +30,8 @@ The secrets are stored in four different places:
 - 1password
 
 # Elasticsearch
+Elasticsearch is served through https://www.elastic.co, the credentials are stored in 1password. Make sure that the clusters (esp. crowdbreaks-stg, since it has very little memory, are not overflowing). Delete the older indices if the used storage is getting close to the limit.
+
 ## Billing
 Elasticsearch usage and billing are on AWS marketplace account or on https://www.elastic.co, it's not shown in AWS Costs Explorer.
 
