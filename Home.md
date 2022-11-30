@@ -1,5 +1,6 @@
 This repo contains packages used to run the AWS data pipeline (see README) for the Crowdbreaks project.
 
+# Repo structure
 Below the repo structure is explained:
 - `.github/workflows` contains GitHub Actions workflows for deploying to ECS/Lambda/Sagemaker.
 - `awstools` package contains most of the functions that use AWS SDK for Python + 'global' configs. These helpers are then used throughout the rest of the repo, including Lambda functions, streamer package and Sagemaker tools.
