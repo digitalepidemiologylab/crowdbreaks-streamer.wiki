@@ -17,3 +17,14 @@ Below the repo structure is explained:
 
 # Lambda triggers
 Currently, Lambda triggers are not set automatically (except the S3 triggers when a config is updated). If the functions are recreated from scratch (for example, by deleting all functions and running a 'push-create-lambda' workflow), make sure to set the corresponsing triggers in AWS console.
+
+# How the secrets are stored
+The secrets are stored in four different places:
+- GitHub Actions Secrets
+    - *Settings -> Security -> Secrets -> Actions*
+- AWS Secrets Manager
+    - [CrowdbreaksStreamerPrdSecrets](https://eu-central-1.console.aws.amazon.com/secretsmanager/secret?name=CrowdbreaksStreamerPrdSecrets&region=eu-central-1)
+    - [CrowdbreaksStreamerStgSecrets](https://eu-central-1.console.aws.amazon.com/secretsmanager/secret?name=CrowdbreaksStreamerStgSecrets&region=eu-central-1)
+    - [CrowdbreaksCovidStreamer](https://eu-central-1.console.aws.amazon.com/secretsmanager/secret?name=CrowdbreaksCovidStreamer&region=eu-central-1) (historical)
+- Heroku environment variables
+- 1password
