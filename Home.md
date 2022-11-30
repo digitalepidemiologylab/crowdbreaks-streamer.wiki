@@ -14,3 +14,6 @@ Below the repo structure is explained:
 		- `lambda-subsample-annotations` is used for creating a small evaluation subsample on the annotation results to evaluate annotation results.
 - `streamer` package is used for streaming the data from Twitter API v1.1 (+ v2 is an option) filtering endpoint and sending them to AWS Kinesis Firehose.
 - `Dockerfile` is used to build `streamer` for ECS. If moved to another folder, please change `.github/workflows/aws-*.yml` files to build from there.
+
+# Lambda triggers
+Currently, Lambda triggers are not set automatically (except the S3 triggers when a config is updated). If the functions are recreated from scratch (for example, by deleting all functions and running a 'push-create-lambda' workflow), make sure to set the corresponsing triggers in AWS console.
