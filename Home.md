@@ -19,6 +19,8 @@ Below the repo structure is explained:
 Currently, Lambda triggers are not set automatically (except the S3 triggers when a config is updated). If the functions are recreated from scratch (for example, by deleting all functions and running a 'push-create-lambda' workflow), make sure to set the corresponsing triggers in AWS console.
 
 # How the secrets are stored
+There are 3 sources of secrets: AWS, Elasticseach and Twitter.
+
 The secrets are stored in four different places:
 - GitHub Actions Secrets
     - *Settings -> Security -> Secrets -> Actions*
