@@ -36,7 +36,7 @@ Elasticsearch usage and billing are on AWS marketplace account or on https://www
 # How to launch streamer for Twitter API v2
 In case Twitter v1 gets deprecated, here is how to launch streamer for Twitter API v2 (just for storage, [not for anything else yet](https://github.com/digitalepidemiologylab/crowdbreaks-discussions/discussions/13#discussion-4607203)).
 
-1. Open Dockerfile in the root folder of the repo.
+1. Open the `Dockerfile` in the root folder of the repo.
 2. Change `CMD run-stream -> CMD run-stream-v2` and save.
 3. Run *Actions -> Deploy to Amazon ECS (Production) (aws-prd.yml) -> Run workflow -> Branch: main*.
 4. Restart streamer using the website or AWS ECS.
