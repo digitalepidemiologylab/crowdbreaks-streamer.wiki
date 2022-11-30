@@ -28,3 +28,7 @@ The secrets are stored in four different places:
     - [CrowdbreaksCovidStreamer](https://eu-central-1.console.aws.amazon.com/secretsmanager/secret?name=CrowdbreaksCovidStreamer&region=eu-central-1) (historical)
 - Heroku environment variables
 - 1password
+
+# Elasticsearch
+## Billing
+Elasticsearch usage and billing are on AWS marketplace account or on https://www.elastic.co, it's not shown in AWS Costs Explorer.
